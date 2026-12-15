@@ -1,0 +1,38 @@
+# Reference APK of the original app (behaviour reference only, never commit)
+*.apk
+*.aab
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets (server later)
+.env
+.env.*
+!.env.example
+
+# Personal / third-party material — never public
+books/
+refrence app/
+releases/
+Screenshots/
+CLAUDE.md
+PLAN-*.md
+graphify-out/
+**/graphify-out/
+tools/send-apk-telegram.ps1
+
+# Icon sources from third-party art (only the finished icon is committed)
+assets/icon/audiobook*.png
+assets/icon/flaticon-*.png
+assets/icon/draft-*.png
+assets/icon/drafts/
+
+# Flutter / Android build output
+app/build/
+app/.dart_tool/
+app/android/.gradle/
+app/android/local.properties
+app/android/app/.cxx/

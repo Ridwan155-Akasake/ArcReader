@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawables looked up by name at runtime (audio_service notification icon and
+     media button icons). Without this, release resource shrinking deletes them and
+     the media notification fails ("You must specify an icon resource id"). -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_stat_arcreader,@drawable/audio_service_*" />
